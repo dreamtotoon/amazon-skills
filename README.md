@@ -16,6 +16,7 @@
 | [amazon-listing-copy](skills/amazon-listing-copy/SKILL.md) | 根据商品事实及关键词生成指定站点的文案草稿 | `$amazon-listing-copy 用这份规格和词表起草美国站 Listing。` |
 | [amazon-listing-audit](skills/amazon-listing-audit/SKILL.md) | 对照站点规则和商品证据审核现有 Listing | `$amazon-listing-audit 核对这份文案与证据是否一致。` |
 | [amazon-image-planning-review](skills/amazon-image-planning-review/SKILL.md) | 编制图片需求、核对图片与商品事实并整理审核项 | `$amazon-image-planning-review 根据事实表编制图片任务单。` |
+| [amazon-us-listing-images](skills/amazon-us-listing-images/SKILL.md) | 核验美国站商品事实与竞品，整理关键词并交付 Listing、主副图图需及按需成图 | `$amazon-us-listing-images 为美国站现有商品重做 Listing 和主副图。` |
 | [amazon-product-selection-scoring](skills/amazon-product-selection-scoring/SKILL.md) | 按项目的版本化评分规则比较选品候选并列出待补证据 | `$amazon-product-selection-scoring 按所附规则评审这三款候选产品。` |
 
 六个业务技能从 [amazon-ai-ops](https://github.com/dreamtotoon/amazon-ai-ops) 整理而来。使用自己的项目资料、目标站点规则和有权限的数据源。清洗、规则校验及正式评分仍使用项目提供的确定性工具。资料或工具缺失时，技能会标注待验证项。
